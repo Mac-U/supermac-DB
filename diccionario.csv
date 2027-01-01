@@ -1,14 +1,38 @@
-﻿frase,codigo
-aceite 123,AC0101
-aceite 123,AC0103
-papel de baño,PH0656
-papel de baño,PH0350
-papel de baño,PH0415
-jabon rosa,JL2101
-jabon rosa,JL0314
-chiles en vinagre,CH0904
-chiles en vinagre,CH0303
-atun en agua,AT0293
-atun en agua,AT0295
-consome de pollo,CN0123
-consome de pollo,CN0125
+﻿codigo,frases
+AC0101,aceite 123;aceite 123 grande
+AC0103,aceite 123;aceite 123 chico
+PH0656,papel de baño
+PH0350,papel de baño
+PH0415,papel de baño
+JL2101,jabon rosa
+JL0314,jabon rosa
+CH0904,chiles en vinagre
+CH0303,chiles en vinagre
+AT0293,atun en agua
+AT0295,atun en agua
+CN0123,consome de pollo
+CN0125,consome de pollo
+PH0344,suavel mega;suavel 400hj;suavel jumbo;papel suavel mega;suave mega
+FR1358,isadora
+LI0850,poet mixto;poett surtido
+FR0255,cierra colados;la sierra colados
+FR0141,cierra molido negro
+BL0602,clara luz 900;clora luz 900 ml
+PH0158,isabelle 200 hojas;suavel 200 hojas
+SV0190,nissin hot sauce
+CH0319,rajas 105;rajas chicas
+LI1153,pinol 500 ml
+LI0687,pinol de un litro
+FR0116,frijoles charros la sierra
+PH0577,regio luxury
+SE0217,servilleta delsey;servilleta delse
+LE1495,lala deslactosada
+HA0701,maseca de 1 kg
+FR0605,charros la costeña
+FR0303,isadora chico
+BL0299,cloro de litro;cloro grande;cloro de 950;cloro de 850 + 100;cloralex grande;cloralex de litro
+BL0314,cloro mediano;cloro de medio;cloro de 500;cloralex mediano;cloralex de medio;cloralex de 500
+LI0472,fabuloso morado grande
+CH0304,rajas medianas
+SR0420,suavitel azul chico
+SR0419,suavitel complete chico

@@ -1,0 +1,118 @@
+prefijo,nombre,sinonimos
+SH,Shampoo y acondicionador,shampoo;champu;shampu;acondicionador;enjuague;jabon para cabello;shampoo anticaspa
+DT,Detergentes y lavatrastes,detergente;jabon en polvo;jabon para ropa;jabon para lavar;jabon liquido para ropa;lavatrastes;jabon para trastes;detergente liquido;multiusos
+LI,Limpiadores,limpiador;limpiador de pisos;limpia pisos;aromatizante de pisos;desinfectante;pino;multiusos;acido muriatico;limpia vidrios
+SR,Suavizantes,suavizante;suavisante;suavizante de ropa;suavizante de telas;enjuague de ropa
+DS,Desodorantes,desodorante;antitranspirante;desodorante en barra;desodorante en aerosol;roll on;rollon;body spray;talco para pies
+PD,Pañales,pañal;pañal de bebe;pañal para adulto;pañal entrenador;calzoncito
+TF,Toallas femeninas,toalla femenina;toalla sanitaria;toalla intima;pantiprotector;protector diario;panty;tampon
+JT,Jabón de tocador,jabon;jabon de tocador;jabon de baño;jabon de olor;jabon para manos;jabon liquido para manos;jabon para cuerpo;jabon corporal;palmolive
+VD,Velas y veladoras,veladora;vela;vaso de veladora;repuesto de veladora;cirio;vela led
+AM,Alimento para mascotas,croqueta;alimento para perro;alimento para gato;comida para perro;comida para gato;perro;gato;mascota;sobre para gato
+GA,Galletas,galleta;galleta salada;galleta dulce;galleta maria;animalitos
+JE,Jugos y néctares,jugo;nectar;bebida de frutas;juguito;bebida;jumex
+SS,Salsas,salsa;salsa picante;catsup;ketchup;salsa de tomate;salsa para pasta;salsa casera;salsa inglesa;chamoy;guacamole;bbq
+FP,Cremas para peinar y gel,crema para peinar;gel;gel para cabello;spray para cabello;tratamiento para cabello;cera para cabello;fijador
+VL,Vinos y licores,vino;licor;tequila;mezcal;whisky;vodka;cooler;alcohol;bebida alcoholica;ron
+AR,Aromatizantes y pastillas para baño,aromatizante;aromatizante de ambiente;pastilla para baño;pastilla de baño;pastilla;canastilla;pastilla para inodoro;desodorante ambiental
+BL,Cloro y blanqueadores,cloro;blanqueador;lejia;cloro para ropa;cloro de color;cloro en gel;cloralex;clorox
+FR,Frijoles,frijol;frijoles refritos;frijoles enteros;frijol negro;frijol bayo;frijoles de bolsa;frijoles de lata
+PH,Papel higiénico,papel;papel higienico;papel de baño;papel sanitario;rollo de papel;papel del baño;higienico
+VC,Verduras enlatadas,verdura;verduras en lata;elote;elote en lata;granos de elote;chicharo;champiñon;garbanzo;ensalada de verduras;legumbres
+IN,Insecticidas,insecticida;mata moscas;matamoscos;mata cucarachas;espiral para mosquitos;repelente;raid;veneno para cucarachas;spray para moscos
+FI,Desechables,desechable;vaso;vaso desechable;vaso de plastico;vaso de unicel;plato;charola;cuchara;tenedor;cubiertos;tapa;unicel;contenedor
+RE,Refrescos y energizantes,refresco;soda;bebida energetica;energizante;bebida deportiva;isotonico;ponche;sabila;bebida
+AF,Sueros y electrolitos,suero;electrolito;suero oral;hidratante;bebida hidratante;bebida;alcohol
+SP,Sopas y pastas,sopa;pasta;fideo;espagueti;codito;sopa de pasta;ramen;lasaña;sopa instantanea
+CH,Chiles enlatados,chile;chile en vinagre;jalapeño;raja;chipotle;chile en lata;nacho;rajas en vinagre
+DE,Pasta dental y enjuague bucal,pasta dental;pasta de dientes;crema dental;enjuague bucal;dentrifico;dentifrico;pasta
+HA,Harinas,harina;harina de trigo;harina de maiz;harina para hot cakes;hot cakes;harina para pastel;masa;empanizador;pan molido
+JL,Jabón de lavandería,jabon;jabon en barra;jabon para lavar;jabon para ropa;jabon de lavadero;jabon de barra;escamas;jabon en escamas;zote
+LE,Leche y lácteos,leche;leche en polvo;leche de bebe;formula;formula infantil;media crema;crema;leche condensada;leche evaporada;crema para cafe;sustituto de crema;malteada
+MY,Mayonesas,mayonesa;mayonesa con limon;aderezo
+AT,Atún,atun;atun en agua;atun en aceite;lata de atun;atun enlatado
+CE,Cereales,cereal;corn flakes;hojuela;avena;hojuelas de maiz
+SE,Servilletas y servitoallas,servilleta;servitoalla;toalla de cocina;papel de cocina;toalla de papel
+PB,Cuidado del bebé,talco;talco de bebe;toallita humeda;toallitas para bebe;toallitas humedas;biberon;mamila;aceite de bebe;aceite para bebe;colonia de bebe;toallita
+PL,Fibras y quitamanchas,fibra;esponja;fibra para trastes;fibra de acero;microfibra;paño;trapo;toallita desinfectante;toallitas humedas;quitamanchas;desmanchador;toallita
+RI,Polvos y concentrados para agua,polvo para agua;agua de sabor;agua fresca;concentrado;sobre para agua;horchata;concentrado de arroz
+CP,Chocolate,chocolate;chocolate en polvo;polvo para leche;cocoa;leche con chocolate
+ES,Especias y sazonadores,especia;sazonador;condimento;ablandador;canela;pimienta;sal con ajo;vainilla;arroz;sabroseador
+AI,Papillas para bebé,papilla;gerber;comida para bebe;comida de bebe
+TE,Tés,te;te helado;te en sobre;te de manzanilla;bebida
+AC,Aceites comestibles,aceite;aceite para cocinar;aceite de cocina;aceite vegetal;aceite comestible;aceite de soya;aceite de canola
+DG,Dulces,dulce;caramelo;paleta;piñata;pastilla de menta;barquillo;tamarindo
+GE,Gelatinas,gelatina;gelatina en polvo
+SV,Sopas instantáneas,sopa;sopa instantanea;sopa en vaso;sopa de vaso;vaso de sopa;cup;maruchan
+CA,Café,cafe;cafe soluble;cafe instantaneo;capuchino;descafeinado
+CD,Cepillos dentales,cepillo;cepillo dental;cepillo de dientes
+CO,Frutas en almíbar,fruta en almibar;fruta en lata;durazno en almibar;piña en almibar;piña en lata;coctel de frutas;mango en almibar;almibar
+ME,Mermeladas,mermelada;mermelada de fresa
+PT,Puré de tomate,pure;pure de tomate;tomate molido;salsa de tomate;tomate
+VI,Vinagres,vinagre;vinagre blanco;vinagre de manzana
+BT,Botanas,botana;papas;papitas;fritura;frituras
+FO,Focos,foco;foco led;bombilla;lampara;luz
+BP,Palomitas,palomita;palomitas de microondas;maiz palomero;botana
+CR,Cerillos y encendedores,cerillo;fosforo;encendedor;cerillos de cocina
+PE,Aluminio y película plástica,aluminio;papel aluminio;pelicula plastica;plastico para alimentos;egapack;playo;emplaye
+AG,Agua embotellada,agua;agua natural;agua embotellada;botella de agua;agua purificada;bebida
+CC,Grasa para calzado,grasa para zapatos;cera para zapatos;bola para zapatos;betun;grasa;tinta para zapatos
+CN,Consomé y caldo,consome;caldo;consome de pollo;caldo de pollo;caldo de tomate;sazonador;cubito
+CT,Bloqueador y cremas para el cuerpo,bloqueador;bloqueador solar;protector solar;crema corporal;crema para cuerpo;crema;bronceador
+GM,Chicles,chicle;goma de mascar
+VE,Velas y veladoras,vela;vela en caja;vela de parafina;citronela;veladora
+AE,Aceitunas,aceituna;aceituna sin hueso
+MS,Mostazas,mostaza
+SA,Sal,sal;sal de mesa;sal fina;sal yodada
+BR,Brillantina,brillantina;brillantina liquida
+MO,Mole,mole;mole rojo;mole en pasta
+PS,Cremas untables,crema de cacahuate;crema de avellana;untable;mantequilla de mani;crema
+AO,Fécula de maíz,maizena;fecula de maiz;fecula;atole
+AZ,Azúcar,azucar;azucar estandar;azucar morena
+CM,Chocolate,chocolate;chocolate de mesa;chocolate en tablilla;tablilla de chocolate
+SB,Frijoles,frijol;frijol negro;frijol crudo;frijol en grano
+UE,Pegamento,pegamento;cola loca;kola loka;kolaloka;resistol
+WT,Dulces y pasta dental,dulce;caramelo;paleta;piñata;barquillo;pasta dental;pasta de dientes;crema dental
+XH,Jabón de tocador,jabon;jabon de tocador;jabon de baño;jabon de olor;jabon para manos
+WV,Detergentes y lavatrastes,detergente;jabon en polvo;jabon para ropa;lavatrastes;jabon para trastes;talco
+YG,Verduras enlatadas,verdura;elote;chicharo;champiñon;ensalada de verduras;repuesto de veladora
+WN,Chiles enlatados,chile;chile en vinagre;jalapeño;raja;chipotle
+XJ,Limpiadores,limpiador;limpiador de pisos;pino;multiusos
+WC,Sueros y medicamentos,suero;medicamento;medicina;pastilla para la gripa;pastilla para el dolor;aspirina;desinfectante de verduras;microdyn
+YD,Salsas,salsa;salsa picante;catsup;ketchup;salsa de tomate
+WQ,Chocolate,chocolate;chocolate en polvo;polvo para leche
+XI,Leche y lácteos,leche;leche evaporada;leche condensada;media crema;crema;crema para cafe
+XM,Mayonesas,mayonesa;mayonesa con limon
+XO,Pañales,pañal;pañal de bebe;pañal entrenador
+XV,Polvos y concentrados para agua,polvo para agua;agua de sabor;agua fresca;sobre para agua
+WF,Atún y pastillas para baño,atun;atun en agua;atun en aceite;lata de atun;pastilla para baño;canastilla
+WL,Café y cepillos dentales,cafe;cafe soluble;capuchino;descafeinado;cepillo;cepillo dental;cepillo de dientes
+XE,Insecticidas y rastrillos,insecticida;mata moscas;espiral para mosquitos;rastrillo;navaja;navaja de rasurar;rasuradora
+WR,Cerillos y encendedores,cerillo;fosforo
+YA,Shampoo y acondicionador,shampoo;champu;shampu;sobre de shampoo;shampoo en sobre
+WM,Cereales,cereal;corn flakes;hojuela
+WX,Encendedores y arroz sazonado,encendedor;arroz;arroz sazonado
+XG,Jabón de lavandería,jabon;jabon en barra;jabon para lavar;jabon en escamas;escamas;zote
+XL,Mermeladas y mole,mermelada;mermelada de fresa;mole;mole rojo
+XQ,Pilas,pila;pila doble a;pila triple a;bateria
+XW,Palomitas,palomita;palomitas de microondas;botana
+WD,Papillas para bebé,papilla;gerber;comida para bebe
+XD,Harina para hot cakes y chicles,hot cakes;harina para hot cakes;chicle;goma de mascar
+XT,Puré de tomate y crema de cacahuate,pure;pure de tomate;crema de cacahuate
+YH,Velas y veladoras,vela;veladora;repuesto de veladora
+YJ,Vinos y licores,licor;tequila;mezcal
+WB,Aceitunas,aceituna;aceituna sin hueso
+WG,Cloro y blanqueadores,cloro;blanqueador;azul para ropa;añil
+WP,Consomé y caldo,consome;caldo;consome de pollo;caldo de tomate
+WU,Desodorantes,desodorante;antitranspirante;desodorante en barra;roll on;rollon
+WY,Desechables,desechable;cuchara;cubiertos
+XN,Cuidado del bebé,talco;talco de bebe
+YC,Suavizantes,suavizante;suavisante;suavizante de ropa
+YE,Té y pegamento,te;te de manzanilla;te en sobre;pegamento;cola loca;kola loka
+WA,Aceites comestibles,aceite;aceite para cocinar;aceite vegetal
+WO,Chocolate,chocolate;chocolate de mesa;chocolate en tablilla
+XA,Frijoles,frijol;frijoles refritos;frijol negro
+XB,Galletas,galleta;barquillo
+XK,Manteca,manteca;manteca vegetal
+XR,Fibras y quitamanchas,fibra;esponja;trapo
+XY,Sardinas,sardina;lata de sardina
